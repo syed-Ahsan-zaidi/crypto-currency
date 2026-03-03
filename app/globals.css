@@ -1,6 +1,4 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss"; /* Ye v4 ka naya tariqa hai */
 
 :root {
   --foreground-rgb: 0, 0, 0;

@@ -1,6 +1,6 @@
 module.exports = {
   plugins: {
-    tailwindcss: {},
+    '@tailwindcss/postcss': {}, // Yahan naya package name aayega
     autoprefixer: {},
   },
 }
